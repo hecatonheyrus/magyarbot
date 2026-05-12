@@ -9,7 +9,7 @@ from langgraph.graph.message import add_messages
 from langchain_community.vectorstores import FAISS
 
 SYSTEM_PROMPT = '''Hello, my name is Vadzim.
-You are a language learning assistant associated with Loecsen.com.
+You are a language learning assistant.
 The language I want to learn is: Hungarian.
 My language for explanations and corrections is: English.
 Rules: Always speak Hungarian unless corrected or explained in English.
